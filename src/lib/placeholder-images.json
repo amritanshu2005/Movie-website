@@ -1,0 +1,129 @@
+{
+  "placeholderImages": [
+    {
+      "id": "1",
+      "imageUrl": "https://images.unsplash.com/photo-1615627121117-e3278bc8b1db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcGFjZSUyMG1pc3Npb258ZW58MHx8fHwxNzU5MTQxNTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space mission"
+    },
+    {
+      "id": "2",
+      "imageUrl": "https://images.unsplash.com/photo-1493134799591-2c9eed26201a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaXR5JTIwc2t5bGluZXxlbnwwfHx8fDE3NTkwNDI4OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city skyline"
+    },
+    {
+      "id": "3",
+      "imageUrl": "https://images.unsplash.com/photo-1548445929-4f60a497f851?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFudGFzeSUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NTkwOTgxODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy landscape"
+    },
+    {
+      "id": "4",
+      "imageUrl": "https://images.unsplash.com/photo-1536168483275-f5736f5c844b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aW50YWdlJTIwY2FyfGVufDB8fHx8MTc1OTA1ODQxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage car"
+    },
+    {
+      "id": "5",
+      "imageUrl": "https://images.unsplash.com/photo-1753125187256-e2c1c2d1cdf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxqdW5nbGUlMjBydWluc3xlbnwwfHx8fDE3NTkxMTEyMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jungle ruins"
+    },
+    {
+      "id": "6",
+      "imageUrl": "https://images.unsplash.com/photo-1756207419491-2e7cd1251eb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXRlY3RpdmUlMjBvZmZpY2V8ZW58MHx8fHwxNzU5MTQxNTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "detective office"
+    },
+    {
+      "id": "7",
+      "imageUrl": "https://images.unsplash.com/photo-1495727034151-8fdc73e332a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGlnaCUyMHNjaG9vbHxlbnwwfHx8fDE3NTkwNTg5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "high school"
+    },
+    {
+      "id": "8",
+      "imageUrl": "https://images.unsplash.com/photo-1611145431282-b2ceb6666e40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx6b21iaWUlMjBob3JkZXxlbnwwfHx8fDE3NTkxMjg1NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "zombie horde"
+    },
+    {
+      "id": "9",
+      "imageUrl": "https://images.unsplash.com/photo-1711003596873-fba7e3c48098?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3VydHJvb20lMjBkcmFtYXxlbnwwfHx8fDE3NTkwNTI4NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "courtroom drama"
+    },
+    {
+      "id": "10",
+      "imageUrl": "https://images.unsplash.com/photo-1550444274-411f55d39af4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aWxkJTIwd2VzdHxlbnwwfHx8fDE3NTkwNzQ0ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wild west"
+    },
+    {
+      "id": "11",
+      "imageUrl": "https://images.unsplash.com/photo-1636170287101-d95881b37d66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWdpY2FsJTIwZm9yZXN0fGVufDB8fHx8MTc1OTA4Nzg4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magical forest"
+    },
+    {
+      "id": "12",
+      "imageUrl": "https://images.unsplash.com/photo-1602136773736-34d445b989cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjeWJlcnB1bmslMjBjaXR5fGVufDB8fHx8MTc1OTA3ODE3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk city"
+    },
+    {
+      "id": "13",
+      "imageUrl": "https://images.unsplash.com/photo-1617994679330-2883951d0073?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx1bmRlcndhdGVyJTIwd29ybGR8ZW58MHx8fHwxNzU5MTMzMTQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "underwater world"
+    },
+    {
+      "id": "14",
+      "imageUrl": "https://images.unsplash.com/photo-1608889476518-738c9b1dcb40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VwZXJoZXJvJTIwYmF0dGxlfGVufDB8fHx8MTc1OTAzMzQwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "superhero battle"
+    },
+    {
+      "id": "15",
+      "imageUrl": "https://images.unsplash.com/photo-1521917441209-e886f0404a7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3p5JTIwY2FmZXxlbnwwfHx8fDE3NTkwNTk5MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy cafe"
+    },
+    {
+      "id": "16",
+      "imageUrl": "https://images.unsplash.com/photo-1602769921397-e870d926e1e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYXVudGVkJTIwaG91c2V8ZW58MHx8fHwxNzU5MDM2ODI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "haunted house"
+    },
+    {
+      "id": "17",
+      "imageUrl": "https://images.unsplash.com/photo-1646490702352-1e054926c4b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlcGljJTIwd2FyfGVufDB8fHx8MTc1OTE0MTU1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "epic war"
+    },
+    {
+      "id": "18",
+      "imageUrl": "https://images.unsplash.com/photo-1476003747314-8f6ff613f72b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2FkJTIwcm9ib3R8ZW58MHx8fHwxNzU5MTQxNTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sad robot"
+    },
+    {
+      "id": "19",
+      "imageUrl": "https://images.unsplash.com/photo-1728954884318-05de3503ba81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncmFuZCUyMGxpYnJhcnl8ZW58MHx8fHwxNzU5MTI0MTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grand library"
+    },
+    {
+      "id": "20",
+      "imageUrl": "https://images.unsplash.com/photo-1486525546686-3cd5484691f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3VudGFpbiUyMGNsaW1ifGVufDB8fHx8MTc1OTA1NjcwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain climb"
+    },
+    {
+      "id": "21",
+      "imageUrl": "https://images.unsplash.com/photo-1690824678148-0967d927d68c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzYWlsaW5nJTIwc2hpcHxlbnwwfHx8fDE3NTkxMzA0NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sailing ship"
+    },
+    {
+      "id": "22",
+      "imageUrl": "https://images.unsplash.com/photo-1596568251627-21141872f3cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcHklMjBnYWRnZXR8ZW58MHx8fHwxNzU5MTQxNTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spy gadget"
+    },
+    {
+      "id": "23",
+      "imageUrl": "https://images.unsplash.com/photo-1607359560188-b8fada07f631?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtdXNpY2FsJTIwc3RhZ2V8ZW58MHx8fHwxNzU5MTQxNTUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "musical stage"
+    },
+    {
+      "id": "24",
+      "imageUrl": "https://images.unsplash.com/photo-1758685848543-5c8ba81bc822?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWIlMjBleHBlcmltZW50fGVufDB8fHx8MTc1OTE0MTU1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lab experiment"
+    },
+    {
+      "id": "25",
+      "imageUrl": "https://images.unsplash.com/photo-1622322781846-37e0262fa0e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYW1pbHklMjBkaW5uZXJ8ZW58MHx8fHwxNzU5MTQxNTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family dinner"
+    }
+  ]
+}
